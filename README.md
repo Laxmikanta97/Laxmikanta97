@@ -4,7 +4,7 @@
 </h1> 
 Automation & Data Testing Engineer | Java | SQL Server | Test Automation (UI+API+Database)
 
-With 7+ years in QA, I specialize in Authering automation Scripts, Data recon and ensuring software quality from both application and database perspectives.
+With 8+ years in QA, I specialize in Authering automation Scripts, Data recon and ensuring software quality from both application and database perspectives.
 
 📌 What I Do
 ---
@@ -13,7 +13,7 @@ With 7+ years in QA, I specialize in Authering automation Scripts, Data recon an
 
 🧪 Data Testing: SQL Server, ETL, SSIS
 
-🔄 CI/CD & DevOps: Git, GitHub, Teamcity, Docker
+🔄 CI/CD & DevOps: Git, GitHub, Teamcity, Jenkins, Docker
 
 🌱 Continuous Learning: Generative AI and AI‑Driven Automation Tools
 
